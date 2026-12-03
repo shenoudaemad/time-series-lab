@@ -1,0 +1,43 @@
+{
+  "holt_winters_scratch": {
+    "params": [
+      0.1,
+      0.05,
+      0.3
+    ],
+    "test_rmse": 37.22,
+    "test_mae": 28.0
+  },
+  "log_sarima_statsmodels": {
+    "order": [
+      2,
+      1,
+      1
+    ],
+    "seasonal_order": [
+      1,
+      1,
+      1,
+      12
+    ],
+    "test_rmse": 36.27,
+    "test_mae": 32.72
+  },
+  "forecast_horizon_months": 24,
+  "anomaly_detection": {
+    "injected": [
+      120,
+      121,
+      250,
+      301
+    ],
+    "detected": [
+      2,
+      120,
+      121,
+      301
+    ],
+    "true_positives": 3,
+    "false_positives": 1
+  }
+}
