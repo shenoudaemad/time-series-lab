@@ -32,6 +32,26 @@ Synthetic metric (daily cycle + noise) with 4 injected anomalies at t = 120,
 
 Full numbers in [results/metrics.json](results/metrics.json).
 
+## Run the app (ready to use)
+
+Forecast with Holt-Winters (auto-tuned or manual parameters) and run the rolling z-score anomaly detector, on the built-in airline data or your own CSV.
+
+```bash
+git clone https://github.com/shenoudaemad/time-series-lab
+cd time-series-lab
+./run_app.sh          # Windows: double-click run_app.bat
+```
+
+That creates a virtualenv, installs the requirements and starts the app. Open the printed
+address (usually http://127.0.0.1:7860) in your browser. Or do it by hand:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Needs Python 3.9+. The app is a [Gradio](https://gradio.app) UI in [`app.py`](app.py).
+
 ## Usage
 
 ```bash
